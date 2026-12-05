@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "quotes": [
     {
       "id": "marcus-aurelius-001",
@@ -3124,6 +3124,105 @@
       ],
       "context": "A lifelong evangelist for the search beyond the known, Sagan held that the universe's greatest revelations lie precisely where present imagination cannot yet reach.",
       "contextSource": "Cited in Tim Flannery, Atmosphere of Hope: Solutions to the Climate Crisis (Penguin Books, 2015), p. 162"
+    },
+    {
+      "id": "frederick-douglass-003",
+      "text": "Power concedes nothing without a demand. It never did and it never will.",
+      "author": "Frederick Douglass",
+      "categories": [
+        "courage",
+        "wisdom"
+      ],
+      "context": "From the escaped-slave-turned-abolitionist's most famous oration, marking the anniversary of West Indian emancipation; he argued every concession to liberty was won only through struggle.",
+      "contextSource": "An Address on West India Emancipation (3 August 1857)"
+    },
+    {
+      "id": "frederick-douglass-004",
+      "text": "I would unite with anybody to do right; and with nobody to do wrong.",
+      "author": "Frederick Douglass",
+      "categories": [
+        "courage",
+        "wisdom"
+      ],
+      "context": "His statement of principle from a lecture surveying the abolitionist cause, given a decade after he bought his own freedom and became the movement's leading Black voice.",
+      "contextSource": "Lecture, 'The Anti-Slavery Movement' (1855)"
+    },
+    {
+      "id": "frederick-douglass-005",
+      "text": "To suppress free speech is a double wrong. It violates the rights of the hearer as well as those of the speaker.",
+      "author": "Frederick Douglass",
+      "categories": [
+        "courage",
+        "wisdom"
+      ],
+      "context": "Spoken after a Boston abolitionist meeting was broken up by a mob; Douglass, who had taught himself to read in defiance of slavery's laws, defended free expression as the dread of every tyrant.",
+      "contextSource": "A Plea for Free Speech in Boston (10 December 1860)"
+    },
+    {
+      "id": "frida-kahlo-001",
+      "text": "They thought I was a Surrealist, but I wasn't. I never painted dreams. I painted my own reality.",
+      "author": "Frida Kahlo",
+      "categories": [
+        "creativity",
+        "mindfulness"
+      ],
+      "context": "The Mexican painter, whose work mined a life of chronic pain after a streetcar accident shattered her spine at eighteen, rejecting the Surrealist label the European avant-garde had pinned on her.",
+      "contextSource": "Quoted in Time magazine, 'Mexican Autobiography' (27 April 1953)"
+    },
+    {
+      "id": "frida-kahlo-002",
+      "text": "I am not sick. I am broken. But I am happy to be alive as long as I can paint.",
+      "author": "Frida Kahlo",
+      "categories": [
+        "courage",
+        "creativity"
+      ],
+      "context": "Said near the end of her life, after some thirty operations and years confined to bed, by the artist who turned her own broken body into the subject of her most unflinching self-portraits.",
+      "contextSource": "Quoted in Time, 'Mexican Autobiography' (27 April 1953)"
+    },
+    {
+      "id": "frida-kahlo-003",
+      "text": "I paint self-portraits because I am so often alone, because I am the person I know best.",
+      "author": "Frida Kahlo",
+      "categories": [
+        "creativity",
+        "mindfulness"
+      ],
+      "context": "Her explanation for why self-portraits dominate her work; isolated by illness and long convalescence, Kahlo made her own face the model she returned to again and again.",
+      "contextSource": "Antonio Rodríguez, 'Una pintora extraordinaria,' Así (17 March 1945)"
+    },
+    {
+      "id": "charles-darwin-001",
+      "text": "A man who dares to waste one hour of time has not discovered the value of life.",
+      "author": "Charles Darwin",
+      "categories": [
+        "mindfulness",
+        "wisdom"
+      ],
+      "context": "Written to his sister Susan in the final weeks of the five-year Beagle voyage that gathered the observations from which Darwin would build his theory of natural selection.",
+      "contextSource": "Letter to Susan Elizabeth Darwin (4 August 1836), in The Life and Letters of Charles Darwin (1887)"
+    },
+    {
+      "id": "charles-darwin-002",
+      "text": "Man in his arrogance thinks himself a great work worthy the interposition of a deity. More humble, and I believe truer, to consider him created from animals.",
+      "author": "Charles Darwin",
+      "categories": [
+        "wisdom",
+        "nature"
+      ],
+      "context": "A private note from the transmutation notebooks Darwin kept two decades before publishing, as he first worked out that humans descend from other animals.",
+      "contextSource": "Notebook C (1838), pp. 196–197"
+    },
+    {
+      "id": "charles-darwin-003",
+      "text": "I feel most deeply that the whole subject is too profound for the human intellect. A dog might as well speculate on the mind of Newton. Let each man hope and believe what he can.",
+      "author": "Charles Darwin",
+      "categories": [
+        "wisdom",
+        "nature"
+      ],
+      "context": "Confessing his uncertainty about design and suffering in nature to the botanist Asa Gray, his chief American champion, in the year after On the Origin of Species appeared.",
+      "contextSource": "Letter to Asa Gray (22 May 1860), in The Life and Letters of Charles Darwin (1887)"
     }
   ],
   "authors": {
@@ -3390,6 +3489,14 @@
     "Carl Sagan": {
       "lifespan": "1934–1996",
       "wikipediaTitle": "Carl_Sagan"
+    },
+    "Frida Kahlo": {
+      "lifespan": "1907–1954",
+      "wikipediaTitle": "Frida Kahlo"
+    },
+    "Charles Darwin": {
+      "lifespan": "1809–1882",
+      "wikipediaTitle": "Charles Darwin"
     }
   }
 }
